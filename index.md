@@ -54,6 +54,9 @@ patternfly: true
         <input type="checkbox" value="cisco"> Cisco
       </label>
       <label class="cards-sidebar__checkbox cards-sidebar__checkbox--partner">
+        <input type="checkbox" value="dynatrace"> Dynatrace
+      </label>
+      <label class="cards-sidebar__checkbox cards-sidebar__checkbox--partner">
         <input type="checkbox" value="instana"> IBM Instana
       </label>
       <label class="cards-sidebar__checkbox cards-sidebar__checkbox--partner">
@@ -220,7 +223,7 @@ patternfly: true
         </div>
       </a>
 
-      <a href="{{ '/README-AIOps-Windows-Cert-Rotation' | relative_url }}" class="card-link" data-tags="windows,aiops,solution,published">
+      <a href="{{ '/README-AIOps-Windows-Cert-Rotation' | relative_url }}" class="card-link" data-tags="windows,aiops,security,solution,published">
         <div class="pf-v6-c-card">
           <div class="pf-v6-c-card__header card-header--labels">
             <span class="pf-v6-c-label pf-m-green">
@@ -231,6 +234,9 @@ patternfly: true
             </span>
             <span class="pf-v6-c-label card-label-track card-label-track--aiops">
               <span class="pf-v6-c-label__content">AIOps</span>
+            </span>
+            <span class="pf-v6-c-label card-label-track card-label-track--security">
+              <span class="pf-v6-c-label__content">Security</span>
             </span>
           </div>
           <div class="pf-v6-c-card__title">
@@ -243,6 +249,34 @@ patternfly: true
             <span class="card-partner-logo-set">
               <img src="{{ '/assets/images/logos/windows-logo.png' | relative_url }}" alt="Windows" class="card-partner-logo card-partner-logo--light">
               <img src="{{ '/assets/images/logos/windows-logo-dark.png' | relative_url }}" alt="" class="card-partner-logo card-partner-logo--dark" aria-hidden="true">
+            </span>
+          </div>
+        </div>
+      </a>
+
+      <a href="{{ '/README-Dynatrace-AIOps' | relative_url }}" class="card-link" data-tags="dynatrace,aiops,solution,wip">
+        <div class="pf-v6-c-card">
+          <div class="pf-v6-c-card__header card-header--labels">
+            <span class="pf-v6-c-label pf-m-orange">
+              <span class="pf-v6-c-label__content">
+                <i class="fas fa-exclamation-triangle pf-v6-c-label__icon"></i>
+                Work in Progress
+              </span>
+            </span>
+            <span class="pf-v6-c-label card-label-track card-label-track--aiops">
+              <span class="pf-v6-c-label__content">AIOps</span>
+            </span>
+          </div>
+          <div class="pf-v6-c-card__title">
+            <h3 class="pf-v6-c-card__title-text">Automated Incident Remediation with Dynatrace</h3>
+          </div>
+          <div class="pf-v6-c-card__body">
+            Turn Davis root-cause analysis into governed remediation with Event-Driven Ansible, using either Dynatrace Workflows push or Problems API polling, with entity-tag guardrails and a closed feedback loop onto the Dynatrace timeline.
+          </div>
+          <div class="pf-v6-c-card__footer">
+            <span class="card-partner-logo-set">
+              <img src="{{ '/assets/images/logos/dynatrace-logo.svg' | relative_url }}" alt="Dynatrace" class="card-partner-logo card-partner-logo--light">
+              <img src="{{ '/assets/images/logos/dynatrace-logo-dark.svg' | relative_url }}" alt="" class="card-partner-logo card-partner-logo--dark" aria-hidden="true">
             </span>
           </div>
         </div>
@@ -332,13 +366,13 @@ patternfly: true
         </div>
       </a>
 
-      <a href="{{ '/README-OpenShift-EDA-Kafka' | relative_url }}" class="card-link" data-tags="kafka,aiops,solution,wip">
+      <a href="{{ '/README-OpenShift-EDA-Kafka' | relative_url }}" class="card-link" data-tags="kafka,aiops,solution,published">
         <div class="pf-v6-c-card">
           <div class="pf-v6-c-card__header card-header--labels">
-            <span class="pf-v6-c-label pf-m-orange">
+            <span class="pf-v6-c-label pf-m-green">
               <span class="pf-v6-c-label__content">
-                <i class="fas fa-exclamation-triangle pf-v6-c-label__icon"></i>
-                Work in Progress
+                <i class="fas fa-check-circle pf-v6-c-label__icon"></i>
+                Solution Guide
               </span>
             </span>
             <span class="pf-v6-c-label card-label-track card-label-track--aiops">
@@ -462,13 +496,13 @@ patternfly: true
         </div>
       </a>
 
-      <a href="{{ '/README-Gluware-Network-Automation' | relative_url }}" class="card-link" data-tags="gluware,cisco,network,solution,wip">
+      <a href="{{ '/README-Gluware-Network-Automation' | relative_url }}" class="card-link" data-tags="gluware,cisco,network,solution,published">
         <div class="pf-v6-c-card">
           <div class="pf-v6-c-card__header card-header--labels">
-            <span class="pf-v6-c-label pf-m-orange">
+            <span class="pf-v6-c-label pf-m-green">
               <span class="pf-v6-c-label__content">
-                <i class="fas fa-exclamation-triangle pf-v6-c-label__icon"></i>
-                Work in Progress
+                <i class="fas fa-check-circle pf-v6-c-label__icon"></i>
+                Solution Guide
               </span>
             </span>
             <span class="pf-v6-c-label card-label-track card-label-track--network">
@@ -490,13 +524,13 @@ patternfly: true
         </div>
       </a>
 
-      <a href="{{ '/README-AIOps-LogicMonitor' | relative_url }}" class="card-link" data-tags="logicmonitor,aiops,network,solution,wip">
+      <a href="{{ '/README-AIOps-LogicMonitor' | relative_url }}" class="card-link" data-tags="logicmonitor,aiops,network,solution,published">
         <div class="pf-v6-c-card">
           <div class="pf-v6-c-card__header card-header--labels">
-            <span class="pf-v6-c-label pf-m-orange">
+            <span class="pf-v6-c-label pf-m-green">
               <span class="pf-v6-c-label__content">
-                <i class="fas fa-exclamation-triangle pf-v6-c-label__icon"></i>
-                Work in Progress
+                <i class="fas fa-check-circle pf-v6-c-label__icon"></i>
+                Solution Guide
               </span>
             </span>
             <span class="pf-v6-c-label card-label-track card-label-track--aiops">
@@ -510,7 +544,7 @@ patternfly: true
             <h3 class="pf-v6-c-card__title-text">Closed-Loop Network Remediation with LogicMonitor and Edwin AI</h3>
           </div>
           <div class="pf-v6-c-card__body">
-            A crawl-walk-run maturity model for closed-loop network remediation: LogicMonitor alerts trigger Event-Driven Ansible, progressing from a single BGP-reset job template, to Edwin AI-enriched branched workflows, to agentic remediation via the AAP MCP Server.
+            A crawl-walk-run maturity model for closed-loop network remediation: LogicMonitor Envision maps approved playbooks for manual execution, Edwin AI correlates alerts into Insights for operator-initiated automation, and validated procedures promote to rule-triggered EDA remediation with human approval before writes. Edwin AI chat complements the stages for conversational investigation.
           </div>
           <div class="pf-v6-c-card__footer">
             <span class="card-partner-logo-set card-partner-logo-set--logicmonitor">
@@ -607,7 +641,7 @@ patternfly: true
             <h3 class="pf-v6-c-card__title-text">Security automation with Splunk and Event-Driven Ansible</h3>
           </div>
           <div class="pf-v6-c-card__body">
-            Closed-loop security from Splunk alerts: revoke Vault credentials and stop compromised services on brute-force detection, then contain CVEs, gate patches with OPA and approval, and produce compliance evidence with a scanned container image.
+            Closed-loop security from Splunk alerts: revoke Vault credentials and stop compromised services on brute-force detection, contain CVEs with OPA-gated patching and compliance evidence, and manage Splunk ES correlation searches, findings, and response plans as code.
           </div>
           <div class="pf-v6-c-card__footer">
             <span class="card-partner-logo-set">
@@ -688,10 +722,10 @@ patternfly: true
             </span>
           </div>
           <div class="pf-v6-c-card__title">
-            <h3 class="pf-v6-c-card__title-text">PQC Discovery</h3>
+            <h3 class="pf-v6-c-card__title-text">PQC Discovery: Crypto Agility Automated</h3>
           </div>
           <div class="pf-v6-c-card__body">
-            Assess Post-Quantum Cryptography (PQC) readiness across RHEL 8/9/10 and provide automated remediation for system crypto-policies, SSH, and nginx.
+            One discovery job writes a CBOM and a verdict per host. A later job changes the RHEL crypto-policy, restarts sshd, and leaves application algorithm lines untouched where that policy already applies.
           </div>
           <div class="pf-v6-c-card__footer">
             <span class="card-partner-logo-set card-partner-logo-set--rhel">
@@ -712,15 +746,9 @@ patternfly: true
           </a>
         </div>
         <p class="cards-track-section__intro">Automate from migration to production on OpenShift Virtualization. Start with the foundational guide below, then explore event-driven remediation and related VM lifecycle guides.</p>
-        <a href="{{ '/README-Virtualization' | relative_url }}" id="virtualization-foundational-hero" class="card-link card-link--foundational-hero" data-tags="virtualization,solution,foundational,wip">
+        <a href="{{ '/README-Virtualization' | relative_url }}" id="virtualization-foundational-hero" class="card-link card-link--foundational-hero" data-tags="virtualization,solution,foundational,published">
           <div class="pf-v6-c-card card-foundational card-foundational--hero">
             <div class="pf-v6-c-card__header card-header--labels">
-              <span class="pf-v6-c-label pf-m-orange">
-                <span class="pf-v6-c-label__content">
-                  <i class="fas fa-exclamation-triangle pf-v6-c-label__icon"></i>
-                  Work in Progress
-                </span>
-              </span>
               <span class="pf-v6-c-label pf-m-green">
                 <span class="pf-v6-c-label__content">
                   <i class="fas fa-check-circle pf-v6-c-label__icon"></i>
@@ -743,13 +771,13 @@ patternfly: true
         </a>
         <div class="pf-v6-l-gallery pf-m-gutter cards-gallery" id="virtualization-gallery">
 
-      <a href="{{ '/README-Self-Healing-VMs-OpenShift' | relative_url }}" class="card-link" data-tags="redhat,virtualization,solution,wip">
+      <a href="{{ '/README-Self-Healing-VMs-OpenShift' | relative_url }}" class="card-link" data-tags="redhat,virtualization,solution,published">
         <div class="pf-v6-c-card">
           <div class="pf-v6-c-card__header card-header--labels">
-            <span class="pf-v6-c-label pf-m-orange">
+            <span class="pf-v6-c-label pf-m-green">
               <span class="pf-v6-c-label__content">
-                <i class="fas fa-wrench pf-v6-c-label__icon"></i>
-                Work in Progress
+                <i class="fas fa-check-circle pf-v6-c-label__icon"></i>
+                Solution Guide
               </span>
             </span>
             <span class="pf-v6-c-label card-label-track card-label-track--virtualization">
@@ -760,12 +788,11 @@ patternfly: true
             <h3 class="pf-v6-c-card__title-text">Self-healing VMs on OpenShift</h3>
           </div>
           <div class="pf-v6-c-card__body">
-            Closed-loop VM recovery on OpenShift Virtualization: Event-Driven Ansible consumes health signals, Ansible Automation Platform runs governed remediations, and operators keep RBAC and approval gates.
+            Closed-loop VM recovery on OpenShift Virtualization: Ansible Automation Platform turns health signals into governed remediations such as configuration re-apply, patching, and controlled restarts, with RBAC, approval gates, and snapshot rollback.
           </div>
           <div class="pf-v6-c-card__footer">
             <span class="card-partner-logo-set card-partner-logo-set--openshift">
-              <img src="{{ '/assets/images/logos/Logo-Red_Hat-OpenShift-A-Standard-RGB.Large_logo.jpeg' | relative_url }}" alt="Red Hat OpenShift" class="card-partner-logo card-partner-logo--light">
-              <img src="{{ '/assets/images/logos/Logo-Red_Hat-OpenShift-A-Reverse-RGB.Large_logo.jpeg' | relative_url }}" alt="" class="card-partner-logo card-partner-logo--dark" aria-hidden="true">
+              <img src="{{ '/assets/images/logos/openshift-icon.png' | relative_url }}" alt="Red Hat OpenShift" class="card-partner-logo">
             </span>
           </div>
         </div>
@@ -895,6 +922,156 @@ patternfly: true
         </div>
       </a>
 
+      <a href="{{ '/README-Windows-Estate-Onboarding' | relative_url }}" class="card-link" data-tags="windows,implementation,wip">
+        <div class="pf-v6-c-card">
+          <div class="pf-v6-c-card__header card-header--labels">
+            <span class="pf-v6-c-label pf-m-orange">
+              <span class="pf-v6-c-label__content">
+                <i class="fas fa-exclamation-triangle pf-v6-c-label__icon"></i>
+                Work in Progress
+              </span>
+            </span>
+            <span class="pf-v6-c-label pf-m-blue">
+              <span class="pf-v6-c-label__content">
+                <i class="fas fa-cogs pf-v6-c-label__icon"></i>
+                Implementation Guide
+              </span>
+            </span>
+          </div>
+          <div class="pf-v6-c-card__title">
+            <h3 class="pf-v6-c-card__title-text">Standardize Windows server onboarding</h3>
+          </div>
+          <div class="pf-v6-c-card__body">
+            Move a Windows server from directory onboarding through baseline configuration, IIS deployment, and management registration with a consistent, auditable readiness record.
+          </div>
+        </div>
+      </a>
+
+      <a href="{{ '/README-Windows-IIS-Deployment' | relative_url }}" class="card-link" data-tags="windows,implementation,wip">
+        <div class="pf-v6-c-card">
+          <div class="pf-v6-c-card__header card-header--labels">
+            <span class="pf-v6-c-label pf-m-orange">
+              <span class="pf-v6-c-label__content">
+                <i class="fas fa-exclamation-triangle pf-v6-c-label__icon"></i>
+                Work in Progress
+              </span>
+            </span>
+            <span class="pf-v6-c-label pf-m-blue">
+              <span class="pf-v6-c-label__content">
+                <i class="fas fa-cogs pf-v6-c-label__icon"></i>
+                Implementation Guide
+              </span>
+            </span>
+          </div>
+          <div class="pf-v6-c-card__title">
+            <h3 class="pf-v6-c-card__title-text">Deploy and validate IIS web applications</h3>
+          </div>
+          <div class="pf-v6-c-card__body">
+            Deploy an IIS application with a dedicated identity, HTTPS binding, and an application health gate, replacing independent scripts and manual cutovers.
+          </div>
+        </div>
+      </a>
+
+      <a href="{{ '/README-Windows-SCOM-Remediation' | relative_url }}" class="card-link" data-tags="windows,implementation,wip">
+        <div class="pf-v6-c-card">
+          <div class="pf-v6-c-card__header card-header--labels">
+            <span class="pf-v6-c-label pf-m-orange">
+              <span class="pf-v6-c-label__content">
+                <i class="fas fa-exclamation-triangle pf-v6-c-label__icon"></i>
+                Work in Progress
+              </span>
+            </span>
+            <span class="pf-v6-c-label pf-m-blue">
+              <span class="pf-v6-c-label__content">
+                <i class="fas fa-cogs pf-v6-c-label__icon"></i>
+                Implementation Guide
+              </span>
+            </span>
+          </div>
+          <div class="pf-v6-c-card__title">
+            <h3 class="pf-v6-c-card__title-text">Resolve known Windows service incidents from SCOM alerts</h3>
+          </div>
+          <div class="pf-v6-c-card__body">
+            Route a known SCOM incident through Event-Driven Ansible, controlled remediation, health verification, and escalation instead of manual triage.
+          </div>
+        </div>
+      </a>
+
+      <a href="{{ '/README-Windows-SCVMM-HyperV-Provisioning' | relative_url }}" class="card-link" data-tags="windows,implementation,wip">
+        <div class="pf-v6-c-card">
+          <div class="pf-v6-c-card__header card-header--labels">
+            <span class="pf-v6-c-label pf-m-orange">
+              <span class="pf-v6-c-label__content">
+                <i class="fas fa-exclamation-triangle pf-v6-c-label__icon"></i>
+                Work in Progress
+              </span>
+            </span>
+            <span class="pf-v6-c-label pf-m-blue">
+              <span class="pf-v6-c-label__content">
+                <i class="fas fa-cogs pf-v6-c-label__icon"></i>
+                Implementation Guide
+              </span>
+            </span>
+          </div>
+          <div class="pf-v6-c-card__title">
+            <h3 class="pf-v6-c-card__title-text">Provision Windows virtual machines with SCVMM and Hyper-V</h3>
+          </div>
+          <div class="pf-v6-c-card__body">
+            Provision a template-based Windows VM and bring it into domain inventory and baseline management, instead of leaving it ready in the virtualization platform but not in operations.
+          </div>
+        </div>
+      </a>
+
+      <a href="{{ '/README-Windows-Patching-Pipeline' | relative_url }}" class="card-link" data-tags="windows,implementation,wip">
+        <div class="pf-v6-c-card">
+          <div class="pf-v6-c-card__header card-header--labels">
+            <span class="pf-v6-c-label pf-m-orange">
+              <span class="pf-v6-c-label__content">
+                <i class="fas fa-exclamation-triangle pf-v6-c-label__icon"></i>
+                Work in Progress
+              </span>
+            </span>
+            <span class="pf-v6-c-label pf-m-blue">
+              <span class="pf-v6-c-label__content">
+                <i class="fas fa-cogs pf-v6-c-label__icon"></i>
+                Implementation Guide
+              </span>
+            </span>
+          </div>
+          <div class="pf-v6-c-card__title">
+            <h3 class="pf-v6-c-card__title-text">Patch Windows servers in stages with health checks</h3>
+          </div>
+          <div class="pf-v6-c-card__body">
+            Apply approved Windows updates in controlled rings with reboot coordination, health checks, and compliance evidence.
+          </div>
+        </div>
+      </a>
+
+      <a href="{{ '/README-AAP-Performance-Capacity-Automation-Design' | relative_url }}" class="card-link" data-tags="ansible,aap,performance,capacity,reliability,implementation,wip">
+        <div class="pf-v6-c-card">
+          <div class="pf-v6-c-card__header card-header--labels">
+            <span class="pf-v6-c-label pf-m-orange">
+              <span class="pf-v6-c-label__content">
+                <i class="fas fa-exclamation-triangle pf-v6-c-label__icon"></i>
+                Work in Progress
+              </span>
+            </span>
+            <span class="pf-v6-c-label pf-m-blue">
+              <span class="pf-v6-c-label__content">
+                <i class="fas fa-cogs pf-v6-c-label__icon"></i>
+                Implementation Guide
+              </span>
+            </span>
+          </div>
+          <div class="pf-v6-c-card__title">
+            <h3 class="pf-v6-c-card__title-text">Designing a reliable, measurable Ansible Automation Platform workload</h3>
+          </div>
+          <div class="pf-v6-c-card__body">
+            Assess AAP workload shape, isolate limiting dependencies, choose targeted remediations, and validate performance and capacity changes with comparable evidence.
+          </div>
+        </div>
+      </a>
+
       <a href="{{ '/README-AAP-HA-DR-OpenShift' | relative_url }}" class="card-link" data-tags="cloudnativepg,implementation,published">
         <div class="pf-v6-c-card">
           <div class="pf-v6-c-card__header">
@@ -951,6 +1128,28 @@ patternfly: true
           </div>
           <div class="pf-v6-c-card__body">
             Closed-loop automated enforcement architecture using Falco for runtime syscall monitoring and Event-Driven Ansible to dynamically apply MITRE ATT&CK mitigation policies.
+          </div>
+        </div>
+      </a>
+
+      <a href="{{ '/README-Exposure-Reporting' | relative_url }}" class="card-link" data-tags="redhat,security,implementation,published">
+        <div class="pf-v6-c-card">
+          <div class="pf-v6-c-card__header card-header--labels">
+            <span class="pf-v6-c-label pf-m-blue">
+              <span class="pf-v6-c-label__content">
+                <i class="fas fa-cogs pf-v6-c-label__icon"></i>
+                Implementation Guide
+              </span>
+            </span>
+            <span class="pf-v6-c-label card-label-track card-label-track--security">
+              <span class="pf-v6-c-label__content">Security</span>
+            </span>
+          </div>
+          <div class="pf-v6-c-card__title">
+            <h3 class="pf-v6-c-card__title-text">Exposure Reporting: Map CVE notifications to inventory</h3>
+          </div>
+          <div class="pf-v6-c-card__body">
+            Query Red Hat Trusted Profile Analyzer for a CVE, match the SBOMs that contain the vulnerable package to Ansible inventory hosts, and publish an exposure report plus a Controller inventory that remediation jobs can target.
           </div>
         </div>
       </a>
@@ -1027,7 +1226,7 @@ patternfly: true
 
     <div class="cards-contributing">
       <h2>Contributing</h2>
-      <p>Writing a new guide? Start with the <a href="{{ '/best-practices/' | relative_url }}">Best Practices hub</a>. Choose the Solution Guide or Implementation Guide framework, scoring rubric, and starter template for your content type.</p>
+      <p>Writing a new guide? Start with <a href="{{ '/contributing/' | relative_url }}">How to contribute</a> (pull requests, fork preview, AI prompts), then the <a href="{{ '/best-practices/' | relative_url }}">Best Practices hub</a> for the Solution Guide or Implementation Guide framework and rubric.</p>
     </div>
 
   </div>

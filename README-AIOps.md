@@ -76,7 +76,7 @@ Most teams still lean heavily on **task-based** work, with **event-driven** adop
 Ansible Automation Platform is the **trusted execution and orchestration layer** for AIOps. Partner observability, ITSM, and cloud tools supply signals; AAP and **EDA** close the loop with auditability and RBAC.
 
 - <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3a5.png" width="20" style="vertical-align:text-bottom;"> [YouTube video (~2 min)](https://youtu.be/a3fCHd2vTXU?si=L_5jGYZFtb3SzCJq)
-- <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f4e2.png" width="20" style="vertical-align:text-bottom;"> [Please consider subscribing to the Ansible Team!](https://youtube.com/ansibleautomation?sub_confirmation=1)
+- <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f4e2.png" width="20" style="vertical-align:text-bottom;"> [Please consider subscribing to the Ansible Team!](https://www.youtube.com/ansibleautomation?sub_confirmation=1)
 
 ### Who Benefits
 
@@ -267,6 +267,12 @@ Examples of tools that can feed EDA directly or via a bus (see [Common AIOps use
 <td>Filebeat is a lightweight, open-source log shipper from Elastic that forwards logs from end-systems to a message aggregator. It is not an observability platform on its own -- it requires a message bus like Kafka to transport events to EDA. Workshops often use Filebeat because it is free, low-overhead, and easy to deploy in lab environments.</td>
 <td>--</td>
 <td>--</td>
+</tr>
+<tr>
+<td><a id="dynatrace"></a><span class="guide-tool-logo-set"><img class="guide-tool-logo guide-tool-logo--light" src="assets/images/logos/dynatrace-logo.svg" alt=""><img class="guide-tool-logo guide-tool-logo--dark" src="assets/images/logos/dynatrace-logo-dark.svg" alt="" aria-hidden="true"></span><strong>Dynatrace</strong></td>
+<td>Dynatrace combines OneAgent auto-instrumentation with a live Smartscape topology, so Davis causal AI resolves a storm of correlated symptoms into a single problem with one root-cause entity. That precision is what makes it a strong EDA trigger: the rulebook receives an identified cause rather than a pile of alerts. Dynatrace can push problems into EDA from a workflow, or EDA can poll the Dynatrace Problems API directly.</td>
+<td><a target="_blank" href="https://console.redhat.com/ansible/automation-hub/collections/published/dynatrace/event_driven_ansible/details">Dynatrace</a></td>
+<td><a href="README-Dynatrace-AIOps.html">Dynatrace AIOps</a></td>
 </tr>
 <tr>
 <td><a id="ibm-instana"></a><span class="guide-tool-logo-set"><img class="guide-tool-logo guide-tool-logo--light" src="assets/images/logos/instana-logo.png" alt=""><img class="guide-tool-logo guide-tool-logo--dark" src="assets/images/logos/instana-logo-dark.png" alt="" aria-hidden="true"></span><strong>IBM Instana</strong></td>
